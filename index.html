@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kvíz o lišce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="home-shell" id="homeShell">
+        <div class="home-card">
+          <img
+            class="home-photo"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Alaska%20Red%20Fox%20(Vulpes%20vulpes).jpg?width=1000"
+            alt="Liška v přírodě"
+          />
+          <h1>Projekt Liška</h1>
+          <p class="home-author">Žák 3.B Richard Kulčickij</p>
+          <div class="home-actions">
+            <button id="openBookBtn" class="primary" type="button">Otevřít knížku</button>
+            <button id="openQuizBtn" class="ghost" type="button">Přejít na kvíz</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="book-shell is-hidden" id="bookShell">
+        <button class="home-icon" type="button" data-home aria-label="Zpět na hlavní stránku">⌂</button>
+        <article class="book-hero">
+          <div>
+            <p class="eyebrow">Projekt Richard 3.B</p>
+            <h1>Liška</h1>
+            <p class="book-lead">Nejdřív si prohlédneme malou knížku o lišce. Potom přejdeme na kvíz.</p>
+          </div>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Alaska%20Red%20Fox%20(Vulpes%20vulpes).jpg?width=1000"
+            alt="Liška obecná v přírodě"
+          />
+        </article>
+
+        <section class="book-pages" aria-label="Malá knížka o lišce">
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20(Vulpes%20vulpes)%20(48490221346).jpg?width=900"
+              alt="Liška stojí v přírodě"
+            />
+            <div>
+              <p class="page-number">Fakta 1</p>
+              <h2>Kdo je liška?</h2>
+              <p>Liška je chytré a opatrné zvíře. Často žije v lese, ale někdy se objeví i blízko měst.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes%20vulpes%20standing%20in%20snow.jpg?width=900"
+              alt="Liška ve sněhu"
+            />
+            <div>
+              <p class="page-number">Fakta 2</p>
+              <h2>Ocas a sluch</h2>
+              <p>Liška má dlouhý huňatý ocas. Má také velmi dobrý sluch, který jí pomáhá najít potravu.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20cubs.jpg?width=900"
+              alt="Mláďata lišky"
+            />
+            <div>
+              <p class="page-number">Fakta 3</p>
+              <h2>Liščata</h2>
+              <p>Mláďata lišky se nazývají liščata. Často vyrůstají v noře, kde jsou lépe chráněná.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox,%20Vulpes%20vulpes%20(14729855617).jpg?width=900"
+              alt="Liška v trávě"
+            />
+            <div>
+              <p class="page-number">Fakta 4</p>
+              <h2>Fox znamená liška</h2>
+              <p>Anglické slovo <strong>fox</strong> znamená česky <strong>liška</strong>. Liška obecná je známá rezavou až oranžovou srstí.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20(Vulpes%20vulpes)%20-British%20Wildlife%20Centre-8.jpg?width=900"
+              alt="Liška v přírodě"
+            />
+            <div>
+              <p class="page-number">Fakta 5</p>
+              <h2>Co liška jí?</h2>
+              <p>Liška jí různou potravu. Může lovit malá zvířata, ptáky a hmyz. Někdy si dá také bobule.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/2018-09-07%2001%20Red%20fox%20(Vulpes%20vulpes)%20-%20Izembek%20National%20Wild.jpg?width=900"
+              alt="Liška venku"
+            />
+            <div>
+              <p class="page-number">Fakta 6</p>
+              <h2>Kdy je aktivní?</h2>
+              <p>Liška bývá často aktivní večer a v noci. Pohybuje se tiše a pozorně poslouchá okolí.</p>
+            </div>
+          </article>
+
+          <article class="book-page">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20(Vulpes%20vulpes)%20Surveys%20The%20Landscape%20(23484121868).jpg?width=900"
+              alt="Liška se rozhlíží v krajině"
+            />
+            <div>
+              <p class="page-number">Fakta 7</p>
+              <h2>Mazaná jako liška</h2>
+              <p>Liška je opatrná a chytrá. Proto se říká <strong>mazaný jako liška</strong>, když je někdo chytrý a vychytralý.</p>
+            </div>
+          </article>
+
+        </section>
+
+        <div class="book-finish">
+          <p>Teď už víte pár věcí o lišce. Zkusíme kvíz?</p>
+          <button id="startQuizBtn" class="primary" type="button">Přejít na kvíz</button>
+          <p class="photo-credit">Fotografie: Wikimedia Commons.</p>
+        </div>
+      </section>
+
+      <section class="quiz-shell is-hidden" id="quizShell">
+        <button class="home-icon" type="button" data-home aria-label="Zpět na hlavní stránku">⌂</button>
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Projekt Richard 3.B</p>
+            <h1>Liška</h1>
+          </div>
+          <div class="mascot-wrap" aria-hidden="true">
+            <div class="fox" id="foxMascot">
+              <div class="tail"></div>
+              <div class="body">
+                <div class="belly"></div>
+              </div>
+              <div class="head">
+                <div class="ear left"></div>
+                <div class="ear right"></div>
+                <div class="cheek left"></div>
+                <div class="cheek right"></div>
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="nose"></div>
+                <div class="mouth"></div>
+              </div>
+              <div class="paw left"></div>
+              <div class="paw right"></div>
+            </div>
+          </div>
+          <div class="score-box" aria-live="polite">
+            <span id="progressText">1 / 10</span>
+          </div>
+        </header>
+
+        <section class="question-panel" aria-live="polite">
+          <div class="question-meta">
+            <span id="difficulty">Trochu těžší otázka</span>
+            <span id="statusText">Vyber jednu odpověď</span>
+          </div>
+          <h2 id="questionText"></h2>
+          <div id="answers" class="answers"></div>
+        </section>
+
+        <footer class="controls">
+          <button id="restartBtn" class="ghost" type="button">Začít znovu</button>
+          <button id="nextBtn" class="primary" type="button" disabled>Další</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
